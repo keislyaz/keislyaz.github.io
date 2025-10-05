@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style1.css">
+    <title>1</title>
+</head>
+<body>
+    <header>
+    <div style="width:100%; position: relative; background-color:#9748f8; padding: 10px; height:120px;">
+
+      <img style="float:left; margin:10px; width:200px; height:100px;" src="iphone.png" alt="APPLESTOREIPHONE17" />
+
+      <div style=" padding:90px;">APPLE STORE</div>
+
+      <div style="background-color:#ccb2eb; position: absolute; top: 40%; left: 69%; transform: translate(-40%, -50%); margin: -20px; width:509px; height:30px;" class="link-container">
+      <nav style="position: absolute; top: 50%; left: 20%; transform: translate(-50%, -50%);">
+        <ul>
+          <a style="color:rgb(0, 0, 0); font-weight:bold;margin-left: 60px" href="#">APPLESTORE</a>
+          <a style="color:rgb(0, 0, 0); font-weight:bold;margin-right: 20px;" href="#">IPHONE 17</a>
+          <a style="color:rgb(0, 0, 0); font-weight:bold;margin-right: 20px;" href="#">SALE</a>
+        </ul>
+      </div>
+    </div>
+
+</header>
+  <main>
+    <h2><strong>Ссылки</strong></h2>
+    <ul style="line-height: 30px;">
+        <li style="margin-right: 960px;"><a href="http://kubsu.ru">Сайт КубГУ</a></li> 
+        <li><a href="https://kubsu.ru">Сайт КубГУ 2.0</a></li>
+        <li>
+            <a href="https://max.ru/?ysclid=mfmx7x45ks578217796">
+            <img src="kek.jpg" width="300">
+          </a>
+        </li>
+        <li><a href="kris2.html">Cокращенная ссылкa на внутреннюю страницу</a></li>
+        <li><a href="kriss.html">Cокращенная ссылкa на главную страницу</a></li>
+        <li><a href="#a1">Ссылка на фрагмент</a></li>
+        <li><a href="https://www.dota2.com/home?size=500&color=pink&width=500">Ссылка c 3 параметрами URL</a></li>
+        <li><a href="https://moodle.kubsu.ru/course/view.php?id=780">Cсылка с параметром id в URL</a></li>
+        <li><a href="page.html"> Относительная на страницу в текущем каталоге</a></li>
+        <li><a href="https://about.google/"> Относительная на страницу в каталоге about</a></li>
+        <li><a href="../"> Относительная на страницу в каталоге уровнем выше текущего</a></li>
+        <li><a href="/../../"> Относительная на страницу в каталоге двумя уровнями выше текущего</a></li>
+        <li>Контекстная ссылка в <a href="#">тексте</a> абзаца</li>
+        <li><a href="https://max.ru/?ysclid=mfmx7x45ks578217796#:~:text=%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D1%83%D0%BC%0A%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%0A%D0%B4%D0%BB%D1%8F,%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0">Cсылкa на фрагмент страницы стороннего сайта</a></li>
+         <li><img src="mmd.png" width="411" height="146" usemap="#map"></li>
+        <p><map name="map">
+          <area shape="rect" alt="Maltesers" 
+          coords="18,50,138,160" 
+          href="https://www.maltesers.co.uk">
+          <area shape="rect" alt="MMS" 
+          coords="140,50,255,165" href="https://www.mms.com/en-us"&gt;>
+          <area shape="circle" alt="SKITTLES" 
+          coords="319,150,100" 
+          href="https://www.skittles.com">
+          </map></p>
+          <li><a href="">Cсылкa с пустым href</a></li>
+          <li><a>http://kubsu.ru</a></li>
+          <li><a href="http://" rel="nofollow"> Ссылкa, по которой запрещен переход поисковикам</a></li>
+          <li><a href="http://" rel="noindex"> Ссылкa, по которой запрещен переход поисковикам</a></li>
+          <li>
+            <ol>
+              <li><a href="https://www.mms.com/en-us">M&Ms<title>#</title></a></li>
+              <li><a href="https://www.skittles.com/">Skittles<title>#</title></a></li>
+              <li><a href="https://www.ferrerorocher.com/ru/ru/">Ferrerorocher<title>#</title></a></li>
+            </ol>
+          </li>
+          <li><a href="ftp://user:lover@site.ru/Comp/file.txt">?</a></li>
+    </ul>
+    <div style="margin-left: 25px; margin-bottom: 25px;" st>
+      <form action="" method="get" id="a1">
+          <label for="name">Введите ФИО:</label><br>
+          <input type="text" id="name" name="name" placeholder="Иванов Иван Иванович" type="text" oninput="this.value=this.value.replace(/[^a-zA-Zа-яА-Я\s]/g,'')"quired ><br><br>
+
+          <label for="tel">Введите номер телефона:</label><br>
+          <input type="tel" name="tel" id="tel" placeholder="+7(...)...-..-.." pattern="[0-9]{10}" minlength="10" maxlength="10"oninput="this.value=this.value.replace(/\D/g,'').substring(0,10)" quired><br><br>
+
+          <label for="email">Введите email:</label><br>
+          <input type="email" id="email" name="email" placeholder="name@mail.ru" required><br><br> 
+
+          <label for="date">Введите дату рождения:</label><br>
+          <input type="date" id="date" name="date" required><br><br>
+
+         <legend>Выберите пол</legend>
+                <label>
+                <input type="radio" name="level">
+                Мужской
+                </label>
+                <label>
+                <input type="radio" name="level"checked>
+                Женский
+                </label>
+                <br><br>
+        
+
+          <label>Любимый язык програмирования:</label><br>
+          <select name="field-name-3">
+          <option value="Значение1">С++</option>
+          <option value="Значение2" selected="selected">Java</option>
+          <option value="Значение3">C#</option>
+          <option value="значиние4">Java Script</option>
+          <option value="Значение5">Python</option>
+          </select><br></br>
+
+        <label>Многострочное текстовое поле::</label><br>
+        <textarea name="field-name-2"></textarea>
+
+
+        <br/>
+        <input type="submit" value="Отправить">
+      </form> 
+
+    </div>
+  </main>
+  <footer></footer>
+</body>
+</html>
