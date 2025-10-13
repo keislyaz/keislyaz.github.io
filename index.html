@@ -1,120 +1,214 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-     <meta charset="UTF-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/style1.css">
-    <title>1</title>
+    <link rel="stylesheet" href="css/style.css">
+    <title>Apple Store</title>
 </head>
 <body>
-    <header>
-    <div style="width:100%; position: relative; background-color:#9748f8; padding: 10px; height:120px;">
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <img src="iphone.png" alt="APPLESTOREIPHONE17" class="logo" />
+                <div class="site-title">APPLE STORE</div>
+            </div>
+        </div>
+    </header>
 
-      <img style="float:left; margin:10px; width:200px; height:100px;" src="iphone.png" alt="APPLESTOREIPHONE17" />
+    <nav id="navigation">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="#">APPLESTORE</a></li>
+                <li><a href="#">IPHONE 17</a></li>
+                <li><a href="#">SALE</a></li>
+            </ul>
+        </div>
+    </nav>
 
-      <div style=" padding:90px;">APPLE STORE</div>
+    <main id="main-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <section class="links-section" id="links">
+                    <h2>Ссылки</h2>
+                    <ul class="links-list">
+                        <li><a href="http://kubsu.ru">Сайт КубГУ</a></li>
+                        <li><a href="https://kubsu.ru">Сайт КубГУ 2.0</a></li>
+                        <li>
+                            <a href="https://max.ru/?ysclid=mfmx7x45ks578217796">
+                                <img src="kek.jpg" width="300" alt="Link image">
+                            </a>
+                        </li>
+                        <li><a href="kris2.html">Сокращенная ссылка на внутреннюю страницу</a></li>
+                        <li><a href="kriss.html">Сокращенная ссылка на главную страницу</a></li>
+                        <li><a href="#a1">Ссылка на фрагмент</a></li>
+                        <li><a href="https://www.dota2.com/home?size=500&color=pink&width=500">Ссылка c 3 параметрами URL</a></li>
+                        <li><a href="https://moodle.kubsu.ru/course/view.php?id=780">Cсылка с параметром id в URL</a></li>
+                        <li><a href="page.html">Относительная на страницу в текущем каталоге</a></li>
+                        <li><a href="https://about.google/">Относительная на страницу в каталоге about</a></li>
+                        <li><a href="../">Относительная на страницу в каталоге уровнем выше текущего</a></li>
+                        <li><a href="/../../">Относительная на страницу в каталоге двумя уровнями выше текущего</a></li>
+                        <li>Контекстная ссылка в <a href="#">тексте</a> абзаца</li>
+                        <li><a href="https://max.ru/?ysclid=mfmx7x45ks578217796#:~:text=%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D1%83%D0%BC%0A%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%0A%D0%B4%D0%BB%D1%8F,%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0">Cсылка на фрагмент страницы стороннего сайта</a></li>
+                        <li>
+                            <img src="mmd.png" width="411" height="146" usemap="#map" alt="Image map">
+                            <map name="map">
+                                <area shape="rect" alt="Maltesers" coords="18,50,138,160" href="https://www.maltesers.co.uk">
+                                <area shape="rect" alt="MMS" coords="140,50,255,165" href="https://www.mms.com/en-us">
+                                <area shape="circle" alt="SKITTLES" coords="319,150,100" href="https://www.skittles.com">
+                            </map>
+                        </li>
+                        <li><a href="">Ссылка с пустым href</a></li>
+                        <li><a>http://kubsu.ru</a></li>
+                        <li><a href="http://" rel="nofollow">Ссылка, по которой запрещен переход поисковикам</a></li>
+                        <li><a href="http://" rel="noindex">Ссылка, по которой запрещен переход поисковикам</a></li>
+                        <li>
+                            <ol>
+                                <li><a href="https://www.mms.com/en-us">M&Ms</a></li>
+                                <li><a href="https://www.skittles.com/">Skittles</a></li>
+                                <li><a href="https://www.ferrerorocher.com/ru/ru/">Ferrerorocher</a></li>
+                            </ol>
+                        </li>
+                        <li><a href="ftp://user:lover@site.ru/Comp/file.txt">FTP ссылка</a></li>
+                    </ul>
+                </section>
 
-      <div style="background-color:#ccb2eb; position: absolute; top: 40%; left: 69%; transform: translate(-40%, -50%); margin: -20px; width:509px; height:30px;" class="link-container">
-      <nav style="position: absolute; top: 50%; left: 20%; transform: translate(-50%, -50%);">
-        <ul>
-          <a style="color:rgb(0, 0, 0); font-weight:bold;margin-left: 60px" href="#">APPLESTORE</a>
-          <a style="color:rgb(0, 0, 0); font-weight:bold;margin-right: 20px;" href="#">IPHONE 17</a>
-          <a style="color:rgb(0, 0, 0); font-weight:bold;margin-right: 20px;" href="#">SALE</a>
-        </ul>
-      </div>
-    </div>
+                <section class="table-section" id="table">
+                    <h2>Таблица</h2>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Колонка 1</th>
+                                <th>Колонка 2</th>
+                                <th>Колонка 3</th>
+                                <th>Колонка 4</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td colspan="2">Объединенные ячейки 1-2</td>
+                                <td>Ячейка 1.3</td>
+                                <td>Ячейка 1.4</td>
+                            </tr>
+                            <tr>
+                                <td>Ячейка 2.1</td>
+                                <td>Ячейка 2.2</td>
+                                <td>Ячейка 2.3</td>
+                                <td>Ячейка 2.4</td>
+                            </tr>
+                            <tr>
+                                <td>Ячейка 3.1</td>
+                                <td>Ячейка 3.2</td>
+                                <td>Ячейка 3.3</td>
+                                <td>Ячейка 3.4</td>
+                            </tr>
+                            <tr>
+                                <td>Ячейка 4.1</td>
+                                <td colspan="2">Объединенные ячейки 4.2-4.3</td>
+                                <td>Ячейка 4.4</td>
+                            </tr>
+                            <tr>
+                                <td>Ячейка 5.1</td>
+                                <td>Ячейка 5.2</td>
+                                <td>Ячейка 5.3</td>
+                                <td>Ячейка 5.4</td>
+                            </tr>
+                            <tr>
+                                <td colspan="4">Объединенные все ячейки строки 6</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
 
-</header>
-  <main>
-    <h2><strong>Ссылки</strong></h2>
-    <ul style="line-height: 30px;">
-        <li style="margin-right: 960px;"><a href="http://kubsu.ru">Сайт КубГУ</a></li> 
-        <li><a href="https://kubsu.ru">Сайт КубГУ 2.0</a></li>
-        <li>
-            <a href="https://max.ru/?ysclid=mfmx7x45ks578217796">
-            <img src="kek.jpg" width="300">
-          </a>
-        </li>
-        <li><a href="kris2.html">Cокращенная ссылкa на внутреннюю страницу</a></li>
-        <li><a href="kriss.html">Cокращенная ссылкa на главную страницу</a></li>
-        <li><a href="#a1">Ссылка на фрагмент</a></li>
-        <li><a href="https://www.dota2.com/home?size=500&color=pink&width=500">Ссылка c 3 параметрами URL</a></li>
-        <li><a href="https://moodle.kubsu.ru/course/view.php?id=780">Cсылка с параметром id в URL</a></li>
-        <li><a href="page.html"> Относительная на страницу в текущем каталоге</a></li>
-        <li><a href="https://about.google/"> Относительная на страницу в каталоге about</a></li>
-        <li><a href="../"> Относительная на страницу в каталоге уровнем выше текущего</a></li>
-        <li><a href="/../../"> Относительная на страницу в каталоге двумя уровнями выше текущего</a></li>
-        <li>Контекстная ссылка в <a href="#">тексте</a> абзаца</li>
-        <li><a href="https://max.ru/?ysclid=mfmx7x45ks578217796#:~:text=%D0%9C%D0%B0%D0%BA%D1%81%D0%B8%D0%BC%D1%83%D0%BC%0A%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%0A%D0%B4%D0%BB%D1%8F,%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0">Cсылкa на фрагмент страницы стороннего сайта</a></li>
-         <li><img src="mmd.png" width="411" height="146" usemap="#map"></li>
-        <p><map name="map">
-          <area shape="rect" alt="Maltesers" 
-          coords="18,50,138,160" 
-          href="https://www.maltesers.co.uk">
-          <area shape="rect" alt="MMS" 
-          coords="140,50,255,165" href="https://www.mms.com/en-us"&gt;>
-          <area shape="circle" alt="SKITTLES" 
-          coords="319,150,100" 
-          href="https://www.skittles.com">
-          </map></p>
-          <li><a href="">Cсылкa с пустым href</a></li>
-          <li><a>http://kubsu.ru</a></li>
-          <li><a href="http://" rel="nofollow"> Ссылкa, по которой запрещен переход поисковикам</a></li>
-          <li><a href="http://" rel="noindex"> Ссылкa, по которой запрещен переход поисковикам</a></li>
-          <li>
-            <ol>
-              <li><a href="https://www.mms.com/en-us">M&Ms<title>#</title></a></li>
-              <li><a href="https://www.skittles.com/">Skittles<title>#</title></a></li>
-              <li><a href="https://www.ferrerorocher.com/ru/ru/">Ferrerorocher<title>#</title></a></li>
-            </ol>
-          </li>
-          <li><a href="ftp://user:lover@site.ru/Comp/file.txt">?</a></li>
-    </ul>
-    <div style="margin-left: 25px; margin-bottom: 25px;" st>
-      <form action="" method="get" id="a1">
-          <label for="name">Введите ФИО:</label><br>
-          <input type="text" id="name" name="name" placeholder="Иванов Иван Иванович" type="text" oninput="this.value=this.value.replace(/[^a-zA-Zа-яА-Я\s]/g,'')"quired ><br><br>
+                <section class="form-section" id="a1">
+                    <h2>Форма</h2>
+                    <form action="" method="get">
+                        <div class="form-group">
+                            <label for="name">Введите ФИО:</label>
+                            <input type="text" id="name" name="name" placeholder="Иванов Иван Иванович" 
+                                   oninput="this.value=this.value.replace(/[^a-zA-Zа-яА-Я\s]/g,'')" required>
+                        </div>
 
-          <label for="tel">Введите номер телефона:</label><br>
-          <input type="tel" name="tel" id="tel" placeholder="+7(...)...-..-.." pattern="[0-9]{10}" minlength="10" maxlength="10"oninput="this.value=this.value.replace(/\D/g,'').substring(0,10)" quired><br><br>
+                        <div class="form-group">
+                            <label for="tel">Введите номер телефона:</label>
+                            <input type="tel" name="tel" id="tel" placeholder="+7(...)...-..-.." 
+                                   pattern="[0-9]{10}" minlength="10" maxlength="10"
+                                   oninput="this.value=this.value.replace(/\D/g,'').substring(0,10)" required>
+                        </div>
 
-          <label for="email">Введите email:</label><br>
-          <input type="email" id="email" name="email" placeholder="name@mail.ru" required><br><br> 
+                        <div class="form-group">
+                            <label for="email">Введите email:</label>
+                            <input type="email" id="email" name="email" placeholder="name@mail.ru" required>
+                        </div>
 
-          <label for="date">Введите дату рождения:</label><br>
-          <input type="date" id="date" name="date" required><br><br>
+                        <div class="form-group">
+                            <label for="date">Введите дату рождения:</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
 
-         <legend>Выберите пол</legend>
-                <label>
-                <input type="radio" name="level">
-                Мужской
-                </label>
-                <label>
-                <input type="radio" name="level"checked>
-                Женский
-                </label>
-                <br><br>
-        
+                        <div class="form-group">
+                            <fieldset>
+                                <legend>Выберите пол</legend>
+                                <label>
+                                    <input type="radio" name="gender" value="male">
+                                    Мужской
+                                </label>
+                                <label>
+                                    <input type="radio" name="gender" value="female" checked>
+                                    Женский
+                                </label>
+                            </fieldset>
+                        </div>
 
-          <label>Любимый язык програмирования:</label><br>
-          <select name="field-name-3">
-          <option value="Значение1">С++</option>
-          <option value="Значение2" selected="selected">Java</option>
-          <option value="Значение3">C#</option>
-          <option value="значиние4">Java Script</option>
-          <option value="Значение5">Python</option>
-          </select><br></br>
+                        <div class="form-group">
+                            <label>Любимый язык программирования (множественный выбор):</label>
+                            <div class="checkbox-group">
+                                <label>
+                                    <input type="checkbox" name="programming-language" value="cplusplus">
+                                    С++
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="programming-language" value="java">
+                                    Java
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="programming-language" value="csharp">
+                                    C#
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="programming-language" value="javascript">
+                                    JavaScript
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="programming-language" value="python">
+                                    Python
+                                </label>
+                            </div>
+                        </div>
 
-        <label>Многострочное текстовое поле::</label><br>
-        <textarea name="field-name-2"></textarea>
+                        <div class="form-group">
+                            <label for="bio">Многострочное текстовое поле:</label>
+                            <textarea id="bio" name="bio" rows="4"></textarea>
+                        </div>
 
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                Я подтверждаю, что ознакомлен(а) и согласен(а) с условиями обработки персональных данных
+                            </label>
+                        </div>
 
-        <br/>
-        <input type="submit" value="Отправить">
-      </form> 
+                        <button type="submit" class="submit-btn">Отправить</button>
+                    </form>
+                </section>
+            </div>
+        </div>
+    </main>
 
-    </div>
-  </main>
-  <footer></footer>
+    <footer id="footer">
+        <div class="container">
+            <p>&copy; Кристина Подушкина</p>
+        </div>
+    </footer>
 </body>
 </html>
